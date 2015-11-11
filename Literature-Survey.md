@@ -12,6 +12,10 @@ http://cs231n.github.io/linear-classify/
 
 In [2], simulation is used to learn the parameters for a walk.
 
+### Ball modelling
+
+In [11], the ball is modeled by position and velocity. In the prediction step of where the ball is going to be, they model the friction between the ball and the ground. To do so, they learn this parameter by rolling the ball in front of the robot several times.
+
 ### Goalie behaviors from other teams
 
 In [1], the team models the velocity of the ball explicitly by keeping a queue of global ball positions. They only estimate velocity if the queue exceeds a certain threshold. The queue is then split in half. In each half, the average is taken, resulting in two points in global coordinate space. From these two points, a velocity vector is calculated, which is taken to be the velocity of the ball. These values inform the goalie whether to step left, right, or to execute a save. This exact mapping is not discussed, though.
@@ -55,3 +59,5 @@ The videos referenced in the paper: original and optimized.
 - [9] Kamijo, Ken-ichi, and Tetsuji Tanigawa. "Stock price pattern recognition-a recurrent neural network approach." Neural Networks, 1990., 1990 IJCNN International Joint Conference on. IEEE, 1990.
 
 - [10] Kombrink, Stefan, et al. "Recurrent Neural Network Based Language Modeling in Meeting Recognition." INTERSPEECH. 2011.
+
+- [11] http://www.b-human.de/downloads/publications/2013/CodeRelease2013.pdf
