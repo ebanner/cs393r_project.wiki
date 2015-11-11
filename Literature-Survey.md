@@ -28,6 +28,8 @@ In [4], the authors use discriminative models to tune the covariance matrices fo
 
 http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 
+Recurrent neural networks are a generalization to feed-forward networks to time-series data. The network is able to condition its output on its previous hidden state and the current input. Recurrent neural networks have been used to predict stock prices [9] and language modeling.
+
 ### Convolutional Neural Network
 
 ### References
@@ -49,3 +51,7 @@ The videos referenced in the paper: original and optimized.
 - [7] http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 
 - [8] http://cs231n.github.io/linear-classify/
+
+- [9] Kamijo, Ken-ichi, and Tetsuji Tanigawa. "Stock price pattern recognition-a recurrent neural network approach." Neural Networks, 1990., 1990 IJCNN International Joint Conference on. IEEE, 1990.
+
+- [10] Kombrink, Stefan, et al. "Recurrent Neural Network Based Language Modeling in Meeting Recognition." INTERSPEECH. 2011.
