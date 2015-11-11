@@ -1,3 +1,7 @@
+## Current Plans
+
+Due to the expected difficulty of 
+
 ## Writeup
 
 Developing a good goalie behavior requires a good model of the ball. The team in [11] maintains several Kalman filters for competing hypotheses with regards to competing hypotheses of where the ball is. They model the ball with position, velocity, and acceleration. In addition, they model the friction between the ball and the floor by learning from examples of how the ball slows down as it is rolled in front of the robot.
