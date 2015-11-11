@@ -14,6 +14,8 @@ In [1], the team models the velocity of the ball explicitly by keeping a queue o
 
 ### Kalman filter
 
+- In [3], the Kalman filter is introduced
+
 ### Recurrent Neural Network
 
 ### Convolutional Neural Network
@@ -24,4 +26,6 @@ In [1], the team models the velocity of the ball explicitly by keeping a queue o
 At http://www.cs.utexas.edu/ftp/pub/AI-Lab/index/html/Abstracts.2004.html#04-313
 
 - [2] Alon Farchy, Samuel Barrett, Patrick MacAlpine, and Peter Stone. Humanoid Robots Learning to Walk Faster: From the Real World to Simulation and Back. In Proc. of 12th Int. Conf. on Autonomous Agents and Multiagent Systems (AAMAS), May 2013.
-The videos referenced in the paper: original and optimized. 
+The videos referenced in the paper: original and optimized.
+
+- [3] Thrun, Sebastian, Wolfram Burgard, and Dieter Fox. Probabilistic robotics. MIT press, 2005.
