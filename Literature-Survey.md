@@ -1,5 +1,9 @@
 ## Relevant Areas
 
+### Vision
+
+We use the blob formation union find and run-length encoding scheme found in [6] for blob-detection
+
 ### Softmax classifier
 
 http://cs231n.github.io/linear-classify/
@@ -36,3 +40,5 @@ The videos referenced in the paper: original and optimized.
 - [4] Abbeel, Pieter, et al. "Discriminative Training of Kalman Filters." Robotics: Science and Systems. 2005.
 
 - [5] Peter Stone, Kurt Dresner, Selim T. Erdo\ugan, Peggy Fidelman, Nicholas K. Jong, Nate Kohl, Gregory Kuhlmann, Ellie Lin, Mohan Sridharan, Daniel Stronger, and Gurushyam Hariharan. The UT Austin Villa 2003 Four-Legged Team. In Daniel Polani, Brett Browning, Andrea Bonarini, and Kazuo Yoshida, editors, RoboCup-2003: Robot Soccer World Cup VII, Springer Verlag, Berlin, 2004.
+
+- [6] Veloso, M., J. Bruce, and T. Balch. "Fast and Cheap Color Image Segmentation for Interactive Robots." Proceedings of the 2000 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS'00). Vol. 3. 2000.
