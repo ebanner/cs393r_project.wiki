@@ -20,8 +20,9 @@ In [5], they just wait for the ball to get within a certain closeness threshold.
 
 ### Kalman filter
 
-- In [3], the Kalman filter is introduced. Note the fact that the covariance matrices are left to the designer to come up with. This is a labor-intensive, error prone task.
-- In [4], the authors use discriminative models to tune the covariance matrices for a Kalman filter. In their case, they had access to gold-standard data via a highly-accurate GPS sensor on the robot's position they were modeling. In this case, we have no such gold-standard data. The best we could hope for is to learn from simulation, but gaussian noise is unlikely to reflect the true noise we experience on the nao.
+In [3], the Kalman filter is introduced. Note the fact that the covariance matrices are left to the designer to come up with. This is a labor-intensive, error prone task.
+
+In [4], the authors use discriminative models to tune the covariance matrices for a Kalman filter. In their case, they had access to gold-standard data via a highly-accurate GPS sensor on the robot's position they were modeling. In this case, we have no such gold-standard data. The best we could hope for is to learn from simulation, but gaussian noise is unlikely to reflect the true noise we experience on the nao.
 
 ### Recurrent Neural Network
 
