@@ -47,3 +47,5 @@ The videos referenced in the paper: original and optimized.
 - [6] Veloso, M., J. Bruce, and T. Balch. "Fast and Cheap Color Image Segmentation for Interactive Robots." Proceedings of the 2000 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS'00). Vol. 3. 2000.
 
 - [7] http://karpathy.github.io/2015/05/21/rnn-effectiveness/
+
+- [8] http://cs231n.github.io/linear-classify/
