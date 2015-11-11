@@ -1,0 +1,7 @@
+* [Home](https://github.com/ebanner/cs393r_project/wiki)
+* [Plan of Action](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action)
+    * [Generate Training Data](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action#generate-training-data)
+    * [Softmax Classifier](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action#softmax-classifier)
+    * [Remove Kalman Filter](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action#cut-out-the-kalman-filter)
+    * [Frame-Space and Kinematic Features](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action#frame-space-and-kinematic-features)
+    * [Only Images](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action#only-images)
