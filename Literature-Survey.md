@@ -1,10 +1,10 @@
-# Relevant Areas
+## Relevant Areas
 
 - Softmax classifier
   - http://cs231n.github.io/linear-classify/
 - Generating training data from a simulator
 - Goalie behaviors from other teams
-  - In one, the team models the velocity of the ball explicitly. They model the velocity by keeping a queue of global ball positions and only model the velocity if the queue exceeds a certain threshold. This queue is split in half. In each half, the average is taken, resulting in two points. From these two points, a velocity vector is calculated. This is taken to be the velocity. The report says nothing of when a goal save motion is fired.
+  - In one, the team models the velocity of the ball explicitly. They model the velocity by keeping a queue of global ball positions and only model the velocity if the queue exceeds a certain threshold. This queue is split in half. In each half, the average is taken, resulting in two points. From these two points, a velocity vector is calculated. This is taken to be the velocity. These values inform the goalie whether to step left, right, or to execute a save. This exact mapping is not discussed, though.
 - Kalman filter
 - Recurrent Neural Network
 - Convolutional Neural Network
