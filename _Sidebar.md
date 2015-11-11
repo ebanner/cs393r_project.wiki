@@ -1,4 +1,5 @@
 * [Home](https://github.com/ebanner/cs393r_project/wiki)
+* [Literature Survey](https://github.com/ebanner/cs393r_project/wiki/Literature-Survey)
 * [Plan of Action](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action)
     * [Generate Training Data](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action#generate-training-data)
     * [Softmax Classifier](https://github.com/ebanner/cs393r_project/wiki/Plan-of-Action#softmax-classifier)
