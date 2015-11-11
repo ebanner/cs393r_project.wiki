@@ -26,6 +26,8 @@ In [4], the authors use discriminative models to tune the covariance matrices fo
 
 ### Recurrent Neural Network
 
+http://karpathy.github.io/2015/05/21/rnn-effectiveness/
+
 ### Convolutional Neural Network
 
 ### References
@@ -43,3 +45,5 @@ The videos referenced in the paper: original and optimized.
 - [5] Peter Stone, Kurt Dresner, Selim T. Erdo\ugan, Peggy Fidelman, Nicholas K. Jong, Nate Kohl, Gregory Kuhlmann, Ellie Lin, Mohan Sridharan, Daniel Stronger, and Gurushyam Hariharan. The UT Austin Villa 2003 Four-Legged Team. In Daniel Polani, Brett Browning, Andrea Bonarini, and Kazuo Yoshida, editors, RoboCup-2003: Robot Soccer World Cup VII, Springer Verlag, Berlin, 2004.
 
 - [6] Veloso, M., J. Bruce, and T. Balch. "Fast and Cheap Color Image Segmentation for Interactive Robots." Proceedings of the 2000 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS'00). Vol. 3. 2000.
+
+- [7] http://karpathy.github.io/2015/05/21/rnn-effectiveness/
