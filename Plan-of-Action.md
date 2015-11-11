@@ -23,6 +23,19 @@ We treat the problem of shot detection as a classification problem and use train
 We will train a softmax classifier to predict these labels. This should be well within the ability of a softmax classifier because the class label *is* a linear combination of the inputs.
 
 ## RNN with Position only
+
+I will train a RNN on global position data alone. This has the benefit of eliminating the noisy velocity estimates estimated from the Kalman filter. The use of a RNN is key because the RNN is able to condition its prediction on previous inputs. No model that makes a markov assumption and gets only position data will be able to predict shots on goal with reasonable accuracy.
+
 ## Cut out the Kalman Filter
+
+Here, we remove our dependence on the Kalman filter entirely and use only the ball bearing and distance calculated by vision to the ball as inputs to the RNN. This has the advantage of completely eliminating the error introduced by the Kalman filter estimates.
+
+I expect to reach this stage for the scope of this project.
+
 ## Frame-Space and Kinematic Features
+
+We forgoe vision distance and rely solely on `x` and `y` ball coordinates in frame-space. This has the benefit of removing potentially noisy vision distance estimates at the cost of an added data collection phase. However, this step will require a data collection process, which could be time consuming.
+
 ## Only Images
+
+This is the holy grail. By throwing away all intermediate noisy calculations (e.g. ball location, size, and distance), predictions are made solely from visual data. This stage is the most difficult of all. A CNN will most likely have to be trained to extract good features (possibly unsupervised on past robocup games) and the training data from 4 will be used.
