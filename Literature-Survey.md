@@ -1,3 +1,15 @@
+## Writeup
+
+Developing a good goalie behavior requires a good model of the ball. The team in [11] maintains several Kalman filters for competing hypotheses with regards to competing hypotheses of where the ball is. They model the ball with position, velocity, and acceleration. In addition, they model the friction between the ball and the floor by learning from examples of how the ball slows down as it is rolled in front of the robot.
+
+Other teams [1], [5] do not use Kalman filters to model the ball explicitly, but simply take an average of positions and use it to compute velocity.
+
+All these methods are error prone and introduce error into the system. What's more is these tasks are being learned with the hope that they will be useful for classifying shots on goal. What is missing is tweaking these parameters to optimize the task of detecting shots on goal.
+
+Most goalie behaviors move around [11], [1], [5], but for the purposes of this project, I will assume a static goalie position. I am focusing entirely on predicting shots on goal.
+
+Learning has been applied to the area of robot soccer. For example, the team in [11] learns to model the friction between the floor and the ball by rolling the ball in front of the robot several times and calculating a parameter for this.
+
 ## Relevant Areas
 
 ### Vision
@@ -22,6 +34,10 @@ In [1], the team models the velocity of the ball explicitly by keeping a queue o
 
 In [5], they just wait for the ball to get within a certain closeness threshold. They also incorporate localization and get a cache of position points, which they use to approximate velocity.
 
+In [12], they use an "Intercept" behavior to have the goalie bum-rush the opponent as quickly as possible, rather than wait passively for the ball. To tell whether to enter this behavior, if the ball crosses a certain threshold with regards to closeness, this state is entered.
+
+In [13], the team uses reinforcement learning via a policy gradient method and genetic algorithms to optimize dive times. It's not clear whether they are optimizing how fast they can dive or when they are diving.
+
 ### Kalman filter
 
 In [3], the Kalman filter is introduced. Note the fact that the covariance matrices are left to the designer to come up with. This is a labor-intensive, error prone task.
@@ -33,8 +49,6 @@ In [4], the authors use discriminative models to tune the covariance matrices fo
 http://karpathy.github.io/2015/05/21/rnn-effectiveness/
 
 Recurrent neural networks are a generalization to feed-forward networks to time-series data. The network is able to condition its output on its previous hidden state and the current input. Recurrent neural networks have been used to predict stock prices [9] and language modeling.
-
-### Convolutional Neural Network
 
 ### References
 
@@ -61,3 +75,7 @@ The videos referenced in the paper: original and optimized.
 - [10] Kombrink, Stefan, et al. "Recurrent Neural Network Based Language Modeling in Meeting Recognition." INTERSPEECH. 2011.
 
 - [11] http://www.b-human.de/downloads/publications/2013/CodeRelease2013.pdf
+
+- [12] http://cgi.cse.unsw.edu.au/~robocup/2014ChampionTeamPaperReports/20100930-2010rUNSWiftTeamReport.pdf
+
+- [13] https://drive.google.com/a/utexas.edu/file/d/0B2pxYoIDVWPdY3loSENNd2h1Z3c/view
