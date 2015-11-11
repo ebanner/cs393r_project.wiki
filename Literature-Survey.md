@@ -12,9 +12,12 @@ In [2], simulation is used to learn the parameters for a walk.
 
 In [1], the team models the velocity of the ball explicitly by keeping a queue of global ball positions. They only estimate velocity if the queue exceeds a certain threshold. The queue is then split in half. In each half, the average is taken, resulting in two points in global coordinate space. From these two points, a velocity vector is calculated, which is taken to be the velocity of the ball. These values inform the goalie whether to step left, right, or to execute a save. This exact mapping is not discussed, though.
 
+In [5], they just wait for the ball to get within a certain closeness threshold
+
 ### Kalman filter
 
-- In [3], the Kalman filter is introduced
+- In [3], the Kalman filter is introduced. Note the fact that the covariance matrices are left to the designer to come up with. This is a labor-intensive, error prone task.
+- In [4], the authors use discriminative models to tune the covariance matrices for a Kalman filter. In their case, they had access to gold-standard data via a highly-accurate GPS sensor on the robot's position they were modeling. In this case, we have no such gold-standard data. The best we could hope for is to learn from simulation, but gaussian noise is unlikely to reflect the true noise we experience on the nao.
 
 ### Recurrent Neural Network
 
@@ -29,3 +32,7 @@ At http://www.cs.utexas.edu/ftp/pub/AI-Lab/index/html/Abstracts.2004.html#04-313
 The videos referenced in the paper: original and optimized.
 
 - [3] Thrun, Sebastian, Wolfram Burgard, and Dieter Fox. Probabilistic robotics. MIT press, 2005.
+
+- [4] Abbeel, Pieter, et al. "Discriminative Training of Kalman Filters." Robotics: Science and Systems. 2005.
+
+- [5] Peter Stone, Kurt Dresner, Selim T. Erdo\ugan, Peggy Fidelman, Nicholas K. Jong, Nate Kohl, Gregory Kuhlmann, Ellie Lin, Mohan Sridharan, Daniel Stronger, and Gurushyam Hariharan. The UT Austin Villa 2003 Four-Legged Team. In Daniel Polani, Brett Browning, Andrea Bonarini, and Kazuo Yoshida, editors, RoboCup-2003: Robot Soccer World Cup VII, Springer Verlag, Berlin, 2004.
