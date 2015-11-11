@@ -12,7 +12,7 @@ In [2], simulation is used to learn the parameters for a walk.
 
 In [1], the team models the velocity of the ball explicitly by keeping a queue of global ball positions. They only estimate velocity if the queue exceeds a certain threshold. The queue is then split in half. In each half, the average is taken, resulting in two points in global coordinate space. From these two points, a velocity vector is calculated, which is taken to be the velocity of the ball. These values inform the goalie whether to step left, right, or to execute a save. This exact mapping is not discussed, though.
 
-In [5], they just wait for the ball to get within a certain closeness threshold
+In [5], they just wait for the ball to get within a certain closeness threshold. They also incorporate localization and get a cache of position points, which they use to approximate velocity.
 
 ### Kalman filter
 
