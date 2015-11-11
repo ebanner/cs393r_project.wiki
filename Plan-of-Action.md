@@ -1,6 +1,6 @@
 ## Generate training data
 
-We will write a simple simulator that models ball movement and shots on goal. The following data will be generated:
+We will write a simple simulator that models ball movement and shots on goal. The following data will be generated over the course of the simulator running kicking the ball randomly for a while:
 
 - `x`: x-coordinate of the ball
 - `y`: y-coordinate of the ball
